@@ -45,7 +45,7 @@ st.markdown("""
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-    /* Main theme colors */
+    /* Main theme colors - adaptive to Streamlit Light & Dark mode */
     :root {
         --primary: #2563EB;
         --primary-dark: #1D4ED8;
@@ -56,7 +56,7 @@ st.markdown("""
         --bg-secondary: #F8FAFC;
         --bg-sidebar: #0F172A;
         --text-primary: #0F172A;
-        --text-secondary: #64748B;
+        --text-secondary: #475569;
         --border: #E2E8F0;
     }
 
@@ -161,7 +161,7 @@ st.markdown("""
     .section-header {
         font-size: 1.25rem;
         font-weight: 600;
-        color: var(--text-primary);
+        color: var(--text-color, var(--text-primary));
         margin: 1.5rem 0 1rem 0;
         padding-bottom: 0.5rem;
         border-bottom: 2px solid var(--primary);
@@ -171,7 +171,7 @@ st.markdown("""
     .subsection-header {
         font-size: 1rem;
         font-weight: 600;
-        color: var(--text-primary);
+        color: var(--text-color, var(--text-primary));
         margin: 1rem 0 0.5rem 0;
     }
     
@@ -224,7 +224,7 @@ st.markdown("""
     
     /* Form styling */
     .stForm {
-        background: var(--bg-secondary);
+        background: var(--secondary-background-color, var(--bg-secondary));
         padding: 1.5rem;
         border-radius: 12px;
         border: 1px solid var(--border);
@@ -261,7 +261,7 @@ st.markdown("""
     /* Expander */
     .streamlit-expanderHeader {
         font-weight: 500;
-        color: var(--text-primary);
+        color: var(--text-color, var(--text-primary));
     }
     
     /* Success/Error messages */
