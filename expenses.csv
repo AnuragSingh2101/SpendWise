@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Category,Description,Amount,Payment_Method,Transaction_Type
+TXN000493,2025-01-01,Food,Lunch at office canteen,365.47,Cash,Debit
+TXN000502,2025-01-01,Bills,Society maintenance,4409.42,UPI,Debit
+TXN000067,2025-01-01,Shopping,Shoes,1355.98,Cash,Debit
+TXN000730,2025-01-01,Education,Professional certification,300.0,Credit Card,Debit
+TXN000794,2025-01-01,Shopping,Shoes,150.0,Cash,Debit
+TXN000701,2025-01-02,Shopping,Books,454.55,UPI,Debit
+TXN000734,2025-01-02,Shopping,Accessories,841.91,Credit Card,Debit
+TXN000393,2025-01-03,Transport,Metro card recharge,17.98,UPI,Debit
+TXN000803,2025-01-03,Food,Coffee and snacks,369.22,UPI,Debit
+TXN000795,2025-01-03,Shopping,Sale purchase,150.0,Cash,Debit
+TXN000585,2025-01-03,Entertainment,Gaming - Steam purchase,909.12,UPI,Debit
+TXN000019,2025-01-03,Shopping,Festival shopping,150.0,Debit Card,Debit
+TXN000636,2025-01-03,Bills,Society maintenance,845.14,Cash,Debit
+TXN000174,2025-01-04,Shopping,Home decor,2182.3,Credit Card,Debit
+TXN000374,2025-01-04,Education,Certification exam fee,6837.08,Cash,Credit
+TXN000884,2025-01-04,Food,Food delivery - Swiggy,558.83,Net Banking,Debit
+TXN000621,2025-01-04,Transport,Ola ride,70.95,UPI,Debit
+TXN000361,2025-01-05,Entertainment,Gaming - Steam purchase,1111.61,UPI,Debit
+TXN000094,2025-01-05,Shopping,Sale purchase,844.68,Credit Card,Credit
+TXN000705,2025-01-05,Entertainment,Event tickets,80.0,Credit Card,Debit
+TXN000387,2025-01-05,Education,Online course - Coursera,4367.02,Credit Card,Debit
+TXN000822,2025-01-05,Transport,Rapido ride,290.93,Cash,Debit
+TXN000584,2025-01-06,Shopping,Festival shopping,6041.39,UPI,Debit
+TXN000218,2025-01-06,Transport,Fuel - diesel,126.32,UPI,Debit
+TXN000868,2025-01-06,Transport,Uber ride,183.45,UPI,Debit
+TXN000535,2025-01-06,Bills,Internet - broadband,1848.16,Credit Card,Debit
+TXN000165,2025-01-06,Shopping,Festival shopping,3426.75,UPI,Debit
+TXN000802,2025-01-06,Food,Grocery shopping,246.79,Net Banking,Debit
+TXN000930,2025-01-07,Education,University fees,2737.0,Cash,Debit
+TXN000250,2025-01-07,Bills,DTH recharge,2904.98,UPI,Debit
+TXN000091,2025-01-07,Food,Weekend brunch,369.42,Credit Card,Debit
+TXN000176,2025-01-07,Food,Meal prep supplies,515.44,Cash,Debit
+TXN000064,2025-01-08,Others,Gift,50.0,Cash,Debit
+TXN000514,2025-01-08,Shopping,Gift for friend,150.0,Cash,Debit
+TXN000871,2025-01-08,Bills,Credit card bill,2323.05,Cash,Debit
+TXN000755,2025-01-08,Transport,Cab to airport,55.06,UPI,Debit
+TXN000520,2025-01-08,Bills,DTH recharge,3251.39,Debit Card,Debit
+TXN000690,2025-01-08,Shopping,Skincare products,2388.53,UPI,Debit
+TXN000030,2025-01-09,Entertainment,Amusement park,624.98,UPI,Debit
+TXN000384,2025-01-09,Entertainment,Netflix subscription,484.55,Cash,Debit
+TXN000548,2025-01-09,Food,Food delivery - Swiggy,309.39,UPI,Debit
+TXN000446,2025-01-09,Bills,Mobile recharge - Airtel,3169.67,UPI,Debit
+TXN000013,2025-01-09,Healthcare,Physiotherapy,1562.94,UPI,Debit
+TXN000450,2025-01-09,Food,Street food,138.16,UPI,Debit
+TXN000065,2025-01-10,Transport,Auto rickshaw,231.25,Credit Card,Debit
+TXN000606,2025-01-10,Others,Emergency expense,2001.44,UPI,Debit
+TXN000061,2025-01-10,Bills,Insurance premium,2020.83,UPI,Debit
+TXN000178,2025-01-10,Transport,Fuel - petrol,295.35,Net Banking,Debit
+TXN000818,2025-01-11,Healthcare,Vitamins and supplements,2534.45,Debit Card,Debit
+TXN000512,2025-01-11,Bills,Mobile recharge - Jio,2449.76,Cash,Debit
+TXN000890,2025-01-11,Transport,Local train pass,260.87,UPI,Debit
+TXN000044,2025-01-11,Transport,Rapido ride,119.89,UPI,Debit
+TXN000229,2025-01-11,Transport,Cab to airport,78.47,Cash,Debit
+TXN000693,2025-01-11,Bills,Electricity bill,1418.94,Credit Card,Debit
+TXN000006,2025-01-12,Shopping,Sale purchase,1031.73,Credit Card,Debit
+TXN000609,2025-01-12,Transport,Fuel - petrol,15.0,Cash,Debit
+TXN000558,2025-01-12,Shopping,Home decor,634.88,UPI,Debit
+TXN000625,2025-01-12,Healthcare,Doctor consultation,3589.78,Cash,Debit
+TXN000017,2025-01-13,Food,Dinner with friends,147.43,UPI,Debit
+TXN000579,2025-01-13,Food,Food delivery - Zomato,54.28,Debit Card,Debit
+TXN000166,2025-01-13,Bills,Loan EMI,2912.78,Debit Card,Debit
+TXN000210,2025-01-14,Education,Book purchase,18410.93,UPI,Debit
+TXN000848,2025-01-14,Entertainment,Concert tickets,2273.18,Credit Card,Debit
+TXN000601,2025-01-14,Shopping,Clothing - Myntra,3013.98,UPI,Debit
+TXN000202,2025-01-14,Entertainment,Concert tickets,1136.47,Credit Card,Debit
+TXN000941,2025-01-14,Entertainment,Netflix subscription,80.0,UPI,Debit
+TXN000033,2025-01-14,Transport,Ola ride,148.65,Debit Card,Debit
+TXN000443,2025-01-14,Shopping,Books,150.0,Net Banking,Debit
+TXN000672,2025-01-14,Food,Meal prep supplies,35.0,Cash,Debit
+TXN000139,2025-01-14,Transport,Bus pass,231.35,UPI,Debit
+TXN000138,2025-01-14,Bills,Mobile recharge - Jio,2177.94,Credit Card,Debit
+TXN000158,2025-01-15,Food,Food delivery - Swiggy,444.77,UPI,Debit
+TXN000846,2025-01-15,Bills,Gas cylinder,2992.45,UPI,Debit
+TXN000363,2025-01-15,Transport,Metro card recharge,139.12,Credit Card,Debit
+TXN000289,2025-01-15,Food,Dinner with friends,406.2,Credit Card,Debit
+TXN000227,2025-01-15,Shopping,Books,1628.56,Cash,Debit
+TXN000351,2025-01-15,Food,Street food,412.18,UPI,Debit
+TXN000320,2025-01-16,Bills,Internet - broadband,2369.86,Credit Card,Debit
+TXN000629,2025-01-16,Food,Grocery shopping,361.14,UPI,Debit
+TXN000386,2025-01-16,Food,Meal prep supplies,380.08,Credit Card,Debit
+TXN000183,2025-01-16,Education,Professional certification,300.0,UPI,Credit
+TXN000815,2025-01-16,Others,Donation,1325.48,UPI,Debit
+TXN000662,2025-01-16,Shopping,Sale purchase,406.28,Debit Card,Debit
+TXN000481,2025-01-16,Shopping,Gift for friend,1244.16,Credit Card,Debit
+TXN000453,2025-01-16,Food,Meal prep supplies,152.85,UPI,Debit
+TXN000041,2025-01-16,Food,Food delivery - Zomato,497.69,UPI,Debit
+TXN000910,2025-01-17,Healthcare,Eye checkup,4444.88,Credit Card,Debit
+TXN000256,2025-01-17,Entertainment,Netflix subscription,509.46,Cash,Debit
+TXN000177,2025-01-17,Education,University fees,3052.01,Cash,Debit
+TXN000951,2025-01-17,Food,Food delivery - Zomato,301.75,UPI,Debit
+TXN000786,2025-01-17,Food,Street food,566.16,Credit Card,Debit
+TXN000119,2025-01-17,Bills,DTH recharge,3642.82,Credit Card,Debit
+TXN000048,2025-01-18,Shopping,Electronics,3614.24,UPI,Debit
+TXN000261,2025-01-18,Shopping,Books,630.84,Debit Card,Debit
+TXN000354,2025-01-18,Food,Street food,318.01,UPI,Debit
+TXN000566,2025-01-18,Bills,Water bill,2091.92,UPI,Debit
+TXN000699,2025-01-18,Food,Coffee and snacks,534.81,UPI,Debit
+TXN000752,2025-01-19,Transport,Local train pass,15.0,UPI,Debit
+TXN000404,2025-01-19,Shopping,Flipkart order,1593.96,UPI,Debit
+TXN000421,2025-01-19,Healthcare,Vitamins and supplements,4291.12,Net Banking,Debit
+TXN000297,2025-01-19,Entertainment,Movie tickets,1339.76,UPI,Debit
+TXN000684,2025-01-19,Healthcare,Diagnostic tests,1934.06,UPI,Debit
+TXN000673,2025-01-19,Bills,Gas cylinder,2157.31,Credit Card,Credit
+TXN000998,2025-01-19,Healthcare,Eye checkup,2161.26,Debit Card,Debit
+TXN000831,2025-01-19,Entertainment,Concert tickets,80.0,UPI,Debit
+TXN000828,2025-01-19,Food,Lunch at office canteen,245.43,Cash,Debit
+TXN000273,2025-01-20,Others,Plant purchase,1430.53,UPI,Debit
+TXN000758,2025-01-20,Entertainment,Event tickets,910.9,Cash,Debit
+TXN000468,2025-01-20,Food,Grocery shopping,501.5,Credit Card,Debit
+TXN000217,2025-01-20,Food,Food delivery - Zomato,1148.92,Credit Card,Debit
+TXN000496,2025-01-20,Education,Skill development course,5155.64,UPI,Debit
+TXN000221,2025-01-20,Food,Restaurant dinner,812.93,Credit Card,Debit
+TXN000294,2025-01-21,Food,Lunch at office canteen,519.92,Cash,Debit
+TXN000130,2025-01-21,Transport,Rapido ride,99.65,UPI,Debit
+TXN000084,2025-01-21,Shopping,Clothing - Myntra,463.46,UPI,Debit
+TXN000743,2025-01-21,Food,Meal prep supplies,225.04,UPI,Debit
+TXN000829,2025-01-21,Transport,Cab to airport,107.98,Cash,Debit
+TXN000562,2025-01-21,Bills,DTH recharge,4575.4,Cash,Debit
+TXN000194,2025-01-21,Education,Language learning app,300.0,Credit Card,Debit
+TXN000972,2025-01-21,Healthcare,Emergency room visit,178.42,Cash,Debit
+TXN000220,2025-01-21,Transport,Bike service,158.19,Cash,Debit
+TXN000231,2025-01-22,Bills,Credit card bill,1769.63,Credit Card,Debit
+TXN000074,2025-01-22,Bills,Mobile recharge - Airtel,4064.64,Credit Card,Debit
+TXN000852,2025-01-22,Food,Weekend brunch,238.9,Credit Card,Debit
+TXN000787,2025-01-22,Shopping,Flipkart order,3167.84,UPI,Debit
+TXN000897,2025-01-22,Healthcare,Emergency room visit,949.32,Debit Card,Debit
+TXN000982,2025-01-22,Bills,Internet - broadband,2925.46,Credit Card,Debit
+TXN000733,2025-01-22,Transport,Fuel - petrol,190.83,Credit Card,Debit
+TXN000934,2025-01-23,Entertainment,Amusement park,80.0,Credit Card,Debit
+TXN000281,2025-01-23,Bills,Society maintenance,2613.52,Net Banking,Credit
+TXN000184,2025-01-24,Education,Certification exam fee,4929.89,Credit Card,Debit
+TXN000504,2025-01-24,Others,Donation,950.38,Cash,Debit
+TXN000460,2025-01-24,Transport,Cab to airport,30.21,Credit Card,Debit
+TXN000641,2025-01-24,Food,Meal prep supplies,282.84,Net Banking,Debit
+TXN000622,2025-01-24,Transport,Local train pass,197.15,UPI,Debit
+TXN000292,2025-01-24,Entertainment,Event tickets,504.2,Credit Card,Debit
+TXN000134,2025-01-24,Entertainment,Streaming rental,1084.16,UPI,Debit
+TXN000944,2025-01-24,Healthcare,Vitamins and supplements,1051.24,UPI,Debit
+TXN000131,2025-01-24,Shopping,Electronics,150.0,Net Banking,Debit
+TXN000681,2025-01-25,Food,Grocery shopping,494.33,Net Banking,Debit
+TXN000845,2025-01-25,Entertainment,Comedy show,899.87,Credit Card,Debit
+TXN000728,2025-01-25,Transport,Metro card recharge,184.76,Credit Card,Debit
+TXN000200,2025-01-25,Bills,Gas cylinder,1357.03,Cash,Debit
+TXN000430,2025-01-25,Transport,Cab to airport,15.0,Debit Card,Debit
+TXN000394,2025-01-25,Entertainment,Event tickets,1898.88,Cash,Debit
+TXN000032,2025-01-25,Transport,Auto rickshaw,335.23,Debit Card,Debit
+TXN000115,2025-01-26,Healthcare,Dental checkup,911.46,UPI,Debit
+TXN000157,2025-01-26,Food,Street food,723.15,UPI,Debit
+TXN000036,2025-01-26,Bills,Electricity bill,1279.16,Debit Card,Debit
+TXN000470,2025-01-27,Food,Dinner with friends,234.84,UPI,Debit
+TXN000515,2025-01-27,Transport,Metro card recharge,92.32,UPI,Debit
+TXN000005,2025-01-27,Food,Dinner with friends,303.17,UPI,Debit
+TXN000050,2025-01-27,Transport,Metro card recharge,15.0,UPI,Debit
+TXN000826,2025-01-28,Food,Street food,640.68,UPI,Debit
+TXN000569,2025-01-28,Healthcare,Therapy session,120.0,Debit Card,Debit
+TXN000949,2025-01-28,Food,Food delivery - Zomato,340.88,Credit Card,Debit
+TXN000191,2025-01-28,Healthcare,Vitamins and supplements,530.23,Credit Card,Debit
+TXN000034,2025-01-28,Food,Coffee and snacks,138.46,UPI,Debit
+TXN000078,2025-01-28,Entertainment,Bowling,2540.85,Cash,Debit
+TXN000164,2025-01-28,Others,Salon - haircut,50.0,UPI,Debit
+TXN000980,2025-01-29,Bills,Loan EMI,12627.81,Credit Card,Debit
+TXN000996,2025-01-29,Transport,Metro card recharge,121.89,UPI,Debit
+TXN000318,2025-01-29,Food,Coffee and snacks,287.95,UPI,Debit
+TXN000929,2025-01-29,Food,Food delivery - Zomato,663.1,Debit Card,Debit
+TXN000860,2025-01-29,Food,Food delivery - Swiggy,476.59,Credit Card,Debit
+TXN000212,2025-01-30,Shopping,Books,3771.13,UPI,Debit
+TXN000142,2025-01-30,Food,Street food,611.43,Cash,Debit
+TXN000431,2025-01-30,Food,Lunch at office canteen,113.35,Cash,Debit
+TXN000350,2025-01-30,Shopping,Festival shopping,1073.11,UPI,Debit
+TXN000627,2025-01-30,Shopping,Gift for friend,150.0,UPI,Debit
+TXN000556,2025-01-30,Shopping,Home decor,676.25,Debit Card,Debit
+TXN000511,2025-01-31,Shopping,Flipkart order,2040.91,UPI,Debit
+TXN000451,2025-01-31,Food,Coffee and snacks,337.46,UPI,Debit
+TXN000599,2025-01-31,Shopping,Skincare products,611.41,UPI,Debit
+TXN000280,2025-02-01,Education,Book purchase,1458.75,Cash,Debit
+TXN000079,2025-02-01,Transport,Cab to airport,159.18,UPI,Debit
+TXN000300,2025-02-01,Food,Food delivery - Swiggy,475.93,UPI,Debit
+TXN000960,2025-02-02,Entertainment,Concert tickets,1068.63,UPI,Debit
+TXN000056,2025-02-02,Transport,Uber ride,243.13,UPI,Debit
+TXN000518,2025-02-02,Education,Udemy course,300.0,Cash,Debit
+TXN000116,2025-02-02,Shopping,Home decor,2103.09,UPI,Debit
+TXN000995,2025-02-03,Food,Weekend brunch,149.68,Debit Card,Debit
+TXN000534,2025-02-03,Shopping,Books,150.0,Debit Card,Debit
+TXN000851,2025-02-03,Shopping,Books,253.72,UPI,Debit
+TXN000631,2025-02-03,Entertainment,Streaming rental,80.0,Cash,Debit
+TXN000612,2025-02-03,Transport,Bus pass,144.44,Debit Card,Debit
+TXN000901,2025-02-03,Shopping,Electronics,2237.35,UPI,Debit
+TXN000031,2025-02-03,Entertainment,Comedy show,438.98,Credit Card,Debit
+TXN000650,2025-02-04,Entertainment,Streaming rental,1217.72,UPI,Debit
+TXN000876,2025-02-04,Healthcare,Health checkup,3891.84,Net Banking,Credit
+TXN000145,2025-02-04,Transport,Auto rickshaw,175.99,UPI,Debit
+TXN000471,2025-02-04,Food,Grocery shopping,294.99,UPI,Debit
+TXN000922,2025-02-04,Transport,Cab to airport,47.35,UPI,Debit
+TXN000708,2025-02-04,Transport,Cab to airport,325.48,Credit Card,Debit
+TXN000262,2025-02-04,Transport,Uber ride,144.05,UPI,Debit
+TXN000337,2025-02-04,Transport,Local train pass,67.45,Credit Card,Debit
+TXN000717,2025-02-05,Entertainment,Streaming rental,868.54,UPI,Debit
+TXN000956,2025-02-05,Food,Meal prep supplies,573.46,Cash,Debit
+TXN000523,2025-02-05,Food,Weekend brunch,217.48,UPI,Debit
+TXN000704,2025-02-05,Entertainment,Event tickets,80.0,UPI,Debit
+TXN000966,2025-02-05,Others,Plant purchase,1652.09,Cash,Debit
+TXN000284,2025-02-05,Food,Coffee and snacks,102.44,Debit Card,Debit
+TXN000739,2025-02-05,Healthcare,Pharmacy - medicines,3698.21,Debit Card,Debit
+TXN000872,2025-02-05,Shopping,Flipkart order,150.0,Debit Card,Debit
+TXN000247,2025-02-05,Bills,Mobile recharge - Airtel,2025.05,UPI,Debit
+TXN000365,2025-02-06,Shopping,Festival shopping,2880.29,Credit Card,Debit
+TXN000274,2025-02-06,Entertainment,Comedy show,806.14,Debit Card,Debit
+TXN000298,2025-02-06,Transport,Fuel - diesel,180.73,Cash,Debit
+TXN000971,2025-02-06,Transport,Local train pass,162.81,Net Banking,Credit
+TXN000862,2025-02-06,Transport,Ola ride,15.0,UPI,Debit
+TXN000379,2025-02-07,Transport,Uber ride,368.98,UPI,Debit
+TXN000249,2025-02-07,Shopping,Gift for friend,5030.91,UPI,Debit
+TXN000805,2025-02-07,Shopping,Amazon purchase,631.01,UPI,Debit
+TXN000742,2025-02-07,Food,Street food,94.08,Cash,Debit
+TXN000252,2025-02-07,Bills,Internet - broadband,3417.86,UPI,Debit
+TXN000878,2025-02-07,Healthcare,Doctor consultation,1535.68,Debit Card,Debit
+TXN000707,2025-02-08,Others,Pet care,50.0,UPI,Debit
+TXN000494,2025-02-08,Food,Grocery shopping,177.74,Cash,Debit
+TXN000957,2025-02-08,Food,Street food,418.55,Credit Card,Debit
+TXN000591,2025-02-08,Bills,Credit card bill,2571.57,Debit Card,Debit
+TXN000368,2025-02-08,Shopping,Home decor,1525.18,UPI,Debit
+TXN000937,2025-02-08,Transport,Metro card recharge,47.88,UPI,Debit
+TXN000559,2025-02-08,Bills,Society maintenance,2894.45,UPI,Debit
+TXN000254,2025-02-08,Food,Restaurant dinner,556.49,Cash,Debit
+TXN000773,2025-02-08,Food,Street food,476.48,Cash,Debit
+TXN000380,2025-02-09,Transport,Bus pass,69.17,UPI,Debit
+TXN000242,2025-02-09,Entertainment,Spotify Premium,731.16,UPI,Debit
+TXN000240,2025-02-09,Food,Dinner with friends,520.49,UPI,Debit
+TXN000824,2025-02-09,Entertainment,Comedy show,582.3,UPI,Debit
+TXN000199,2025-02-09,Shopping,Festival shopping,1616.42,Cash,Debit
+TXN000096,2025-02-09,Food,Coffee and snacks,208.05,Debit Card,Debit
+TXN000331,2025-02-10,Others,Plant purchase,490.2,Debit Card,Debit
+TXN000004,2025-02-10,Shopping,Sale purchase,4546.06,UPI,Debit
+TXN000869,2025-02-10,Shopping,Amazon purchase,2817.09,UPI,Debit
+TXN000674,2025-02-10,Transport,Bike service,112.86,Credit Card,Debit
+TXN000464,2025-02-10,Bills,Insurance premium,14336.84,Net Banking,Debit
+TXN000162,2025-02-10,Education,Udemy course,6148.34,UPI,Debit
+TXN000042,2025-02-10,Transport,Uber ride,167.14,Net Banking,Debit
+TXN000898,2025-02-10,Others,Plant purchase,617.37,Credit Card,Debit
+TXN000124,2025-02-10,Food,Lunch at office canteen,69.63,UPI,Debit
+TXN000209,2025-02-10,Shopping,Books,2530.1,UPI,Debit
+TXN000877,2025-02-10,Food,Food delivery - Zomato,246.48,UPI,Debit
+TXN000782,2025-02-11,Bills,Gas cylinder,1164.66,UPI,Debit
+TXN000098,2025-02-11,Healthcare,Eye checkup,1591.58,UPI,Debit
+TXN000896,2025-02-11,Shopping,Sale purchase,2797.42,Debit Card,Debit
+TXN000312,2025-02-11,Shopping,Gift for friend,3697.55,Net Banking,Debit
+TXN000546,2025-02-12,Transport,Bike service,70.31,Credit Card,Debit
+TXN000564,2025-02-12,Education,Certification exam fee,1695.91,Cash,Debit
+TXN000038,2025-02-12,Bills,DTH recharge,540.33,UPI,Debit
+TXN000637,2025-02-12,Transport,Auto rickshaw,232.32,Debit Card,Debit
+TXN000948,2025-02-13,Food,Food delivery - Swiggy,211.62,Debit Card,Debit
+TXN000863,2025-02-13,Entertainment,Movie tickets,1728.5,UPI,Debit
+TXN000604,2025-02-13,Transport,Rapido ride,285.56,Debit Card,Debit
+TXN000789,2025-02-13,Entertainment,Movie tickets,757.9,UPI,Debit
+TXN000747,2025-02-13,Transport,Ola ride,168.68,UPI,Debit
+TXN000578,2025-02-14,Transport,Bus pass,227.09,Cash,Debit
+TXN000530,2025-02-14,Shopping,Clothing - Myntra,150.0,UPI,Debit
+TXN000188,2025-02-14,Others,Gift,441.74,Debit Card,Debit
+TXN000963,2025-02-14,Transport,Cab to airport,169.65,UPI,Debit
+TXN000487,2025-02-14,Shopping,Flipkart order,206.85,UPI,Debit
+TXN000652,2025-02-14,Education,Book purchase,7506.26,UPI,Debit
+TXN001000,2025-02-15,Education,University fees,5290.33,UPI,Debit
+TXN000833,2025-02-15,Entertainment,Event tickets,197.52,Debit Card,Debit
+TXN000389,2025-02-15,Entertainment,Netflix subscription,1370.25,Cash,Debit
+TXN000685,2025-02-15,Food,Food delivery - Swiggy,105.57,Credit Card,Debit
+TXN000059,2025-02-15,Food,Weekend brunch,416.25,UPI,Debit
+TXN000908,2025-02-15,Transport,Cab to airport,224.63,Debit Card,Debit
+TXN000596,2025-02-16,Bills,Mobile recharge - Airtel,1989.98,UPI,Debit
+TXN000270,2025-02-16,Food,Restaurant dinner,376.15,UPI,Debit
+TXN000597,2025-02-16,Shopping,Festival shopping,960.25,Cash,Debit
+TXN000771,2025-02-16,Bills,Loan EMI,3207.75,UPI,Debit
+TXN000725,2025-02-16,Food,Meal prep supplies,384.17,Debit Card,Debit
+TXN000880,2025-02-17,Healthcare,Doctor consultation,2982.59,Debit Card,Debit
+TXN000695,2025-02-17,Bills,Mobile recharge - Jio,3093.1,Credit Card,Debit
+TXN000718,2025-02-17,Entertainment,Spotify Premium,890.18,UPI,Debit
+TXN000441,2025-02-17,Food,Street food,426.81,Credit Card,Debit
+TXN000335,2025-02-17,Bills,Mobile recharge - Airtel,3475.12,Cash,Debit
+TXN000648,2025-02-18,Food,Food delivery - Zomato,339.14,UPI,Debit
+TXN000800,2025-02-18,Transport,Auto rickshaw,152.98,UPI,Debit
+TXN000611,2025-02-18,Education,Book purchase,5617.46,Cash,Debit
+TXN000360,2025-02-18,Transport,Auto rickshaw,67.28,UPI,Debit
+TXN000532,2025-02-18,Transport,Cab to airport,15.0,Credit Card,Debit
+TXN000077,2025-02-19,Transport,Bike service,158.7,Credit Card,Debit
+TXN000936,2025-02-19,Bills,Mobile recharge - Airtel,1997.95,UPI,Debit
+TXN000307,2025-02-19,Transport,Fuel - diesel,277.77,Credit Card,Debit
+TXN000245,2025-02-19,Others,Pet care,50.0,Debit Card,Debit
+TXN000113,2025-02-19,Shopping,Books,1620.46,UPI,Debit
+TXN000916,2025-02-19,Food,Lunch at office canteen,405.8,UPI,Debit
+TXN000778,2025-02-20,Bills,Loan EMI,2252.48,Credit Card,Debit
+TXN000647,2025-02-20,Transport,Bus pass,15.0,UPI,Debit
+TXN000516,2025-02-20,Bills,DTH recharge,3255.39,UPI,Debit
+TXN000436,2025-02-20,Transport,Cab to airport,157.41,UPI,Debit
+TXN000500,2025-02-20,Transport,Local train pass,15.0,Debit Card,Debit
+TXN000291,2025-02-20,Shopping,Festival shopping,1083.76,Net Banking,Debit
+TXN000003,2025-02-20,Transport,Ola ride,1397.42,UPI,Debit
+TXN000661,2025-02-21,Food,Food delivery - Swiggy,235.27,Debit Card,Debit
+TXN000727,2025-02-21,Shopping,Shoes,1536.87,Cash,Debit
+TXN000555,2025-02-21,Entertainment,Netflix subscription,1002.56,UPI,Debit
+TXN000760,2025-02-21,Education,Certification exam fee,5801.24,Debit Card,Debit
+TXN000683,2025-02-22,Entertainment,Event tickets,485.29,Cash,Debit
+TXN000861,2025-02-22,Food,Restaurant dinner,390.58,Credit Card,Debit
+TXN000938,2025-02-22,Entertainment,Event tickets,1225.01,UPI,Debit
+TXN000885,2025-02-22,Entertainment,Netflix subscription,1209.13,UPI,Credit
+TXN000737,2025-02-22,Others,Plant purchase,704.82,Credit Card,Debit
+TXN000770,2025-02-23,Shopping,Gift for friend,5124.9,Debit Card,Debit
+TXN000694,2025-02-23,Transport,Fuel - diesel,211.59,UPI,Debit
+TXN000682,2025-02-23,Transport,Ola ride,37.09,Credit Card,Debit
+TXN000917,2025-02-23,Bills,Loan EMI,3107.9,Net Banking,Debit
+TXN000123,2025-02-23,Entertainment,Gaming - Steam purchase,1641.68,UPI,Debit
+TXN000397,2025-02-23,Bills,Loan EMI,2927.89,Cash,Debit
+TXN000073,2025-02-24,Transport,Local train pass,146.42,Credit Card,Debit
+TXN000740,2025-02-24,Entertainment,Event tickets,1408.62,UPI,Debit
+TXN000583,2025-02-24,Food,Coffee and snacks,476.56,Credit Card,Debit
+TXN000706,2025-02-24,Transport,Uber ride,210.6,Credit Card,Debit
+TXN000347,2025-02-25,Healthcare,Dental checkup,120.0,Debit Card,Debit
+TXN000994,2025-02-25,Food,Meal prep supplies,213.6,Credit Card,Debit
+TXN000473,2025-02-25,Transport,Auto rickshaw,15.0,Cash,Debit
+TXN000114,2025-02-25,Healthcare,Vitamins and supplements,4894.86,UPI,Debit
+TXN000811,2025-02-25,Bills,Water bill,2313.13,UPI,Debit
+TXN000304,2025-02-25,Transport,Rapido ride,211.04,UPI,Debit
+TXN000529,2025-02-26,Education,Skill development course,4038.89,Cash,Debit
+TXN000345,2025-02-26,Education,Certification exam fee,1115.85,Net Banking,Debit
+TXN000798,2025-02-26,Entertainment,Concert tickets,1208.9,UPI,Debit
+TXN000089,2025-02-26,Entertainment,Concert tickets,482.14,UPI,Debit
+TXN000173,2025-02-27,Food,Weekend brunch,334.58,Net Banking,Debit
+TXN000290,2025-02-27,Food,Food delivery - Zomato,225.46,Cash,Debit
+TXN000358,2025-02-27,Transport,Uber ride,121.13,Debit Card,Credit
+TXN000968,2025-02-27,Bills,Internet - broadband,4300.94,UPI,Debit
+TXN000731,2025-02-28,Food,Street food,389.17,Debit Card,Debit
+TXN000793,2025-02-28,Education,Udemy course,4086.32,UPI,Debit
+TXN000062,2025-02-28,Transport,Bus pass,131.43,UPI,Debit
+TXN000029,2025-02-28,Shopping,Accessories,298.72,UPI,Debit
+TXN000167,2025-02-28,Education,Skill development course,6288.24,Cash,Debit
+TXN000574,2025-02-28,Bills,Internet - broadband,2280.9,UPI,Debit
+TXN000847,2025-02-28,Transport,Ola ride,178.92,Cash,Debit
+TXN000832,2025-03-01,Transport,Local train pass,58.13,UPI,Debit
+TXN000501,2025-03-01,Food,Restaurant dinner,535.24,UPI,Debit
+TXN000333,2025-03-01,Healthcare,Emergency room visit,1313.71,Debit Card,Debit
+TXN000433,2025-03-01,Transport,Bike service,123.06,Credit Card,Debit
+TXN000881,2025-03-01,Shopping,Accessories,6553.86,UPI,Debit
+TXN000343,2025-03-02,Shopping,Amazon purchase,1989.93,Debit Card,Debit
+TXN000255,2025-03-02,Transport,Fuel - petrol,15.0,UPI,Debit
+TXN000075,2025-03-02,Shopping,Festival shopping,150.0,UPI,Debit
+TXN000503,2025-03-02,Shopping,Gift for friend,150.0,Credit Card,Debit
+TXN000769,2025-03-02,Shopping,Home decor,246.07,Credit Card,Debit
+TXN000553,2025-03-02,Shopping,Flipkart order,3835.56,UPI,Debit
+TXN000785,2025-03-02,Food,Food delivery - Swiggy,3558.09,Debit Card,Debit
+TXN000928,2025-03-02,Shopping,Books,2254.42,Credit Card,Credit
+TXN000037,2025-03-02,Food,Grocery shopping,391.77,UPI,Debit
+TXN000189,2025-03-02,Food,Meal prep supplies,180.64,UPI,Debit
+TXN000709,2025-03-03,Shopping,Accessories,963.12,Debit Card,Debit
+TXN000160,2025-03-03,Bills,Insurance premium,3156.55,Cash,Debit
+TXN000478,2025-03-03,Food,Street food,412.25,Credit Card,Debit
+TXN000185,2025-03-04,Food,Grocery shopping,305.31,Debit Card,Debit
+TXN000100,2025-03-04,Transport,Auto rickshaw,126.54,Debit Card,Debit
+TXN000754,2025-03-04,Shopping,Books,3607.28,Net Banking,Debit
+TXN000432,2025-03-04,Entertainment,Event tickets,80.0,UPI,Debit
+TXN000082,2025-03-05,Transport,Ola ride,185.71,UPI,Debit
+TXN000323,2025-03-05,Entertainment,Concert tickets,309.07,Credit Card,Debit
+TXN000457,2025-03-05,Food,Weekend brunch,328.59,Credit Card,Debit
+TXN000528,2025-03-05,Food,Coffee and snacks,359.62,UPI,Debit
+TXN000761,2025-03-05,Food,Meal prep supplies,234.87,UPI,Debit
+TXN000390,2025-03-06,Food,Food delivery - Zomato,234.62,UPI,Debit
+TXN000993,2025-03-06,Shopping,Electronics,1005.65,UPI,Debit
+TXN000810,2025-03-06,Education,University fees,300.0,Credit Card,Debit
+TXN000806,2025-03-06,Transport,Bike service,119.08,Cash,Debit
+TXN000466,2025-03-06,Shopping,Flipkart order,1058.06,UPI,Debit
+TXN000161,2025-03-07,Transport,Ola ride,52.53,UPI,Debit
+TXN000545,2025-03-07,Food,Dinner with friends,35.0,Debit Card,Debit
+TXN000843,2025-03-07,Bills,Mobile recharge - Airtel,1377.28,UPI,Debit
+TXN000777,2025-03-07,Shopping,Books,150.0,UPI,Debit
+TXN000492,2025-03-07,Transport,Auto rickshaw,297.99,Cash,Debit
+TXN000632,2025-03-08,Transport,Ola ride,302.96,UPI,Debit
+TXN000045,2025-03-08,Transport,Bus pass,15.0,Debit Card,Debit
+TXN000517,2025-03-08,Entertainment,Netflix subscription,1100.55,UPI,Debit
+TXN000981,2025-03-08,Transport,Bus pass,228.58,Credit Card,Debit
+TXN000999,2025-03-09,Shopping,Clothing - Myntra,357.64,UPI,Debit
+TXN000306,2025-03-09,Bills,Gas cylinder,2617.33,Debit Card,Debit
+TXN000619,2025-03-09,Transport,Local train pass,198.1,Net Banking,Debit
+TXN000021,2025-03-09,Transport,Local train pass,296.56,Debit Card,Debit
+TXN000015,2025-03-09,Education,Book purchase,300.0,UPI,Debit
+TXN000714,2025-03-09,Bills,Loan EMI,2899.14,Credit Card,Debit
+TXN000759,2025-03-10,Shopping,Clothing - Myntra,150.0,Cash,Debit
+TXN000489,2025-03-10,Shopping,Sale purchase,4874.28,Cash,Debit
+TXN000406,2025-03-11,Education,Udemy course,5491.4,UPI,Debit
+TXN000617,2025-03-11,Entertainment,Comedy show,865.64,Credit Card,Debit
+TXN000267,2025-03-11,Food,Dinner with friends,676.48,Debit Card,Debit
+TXN000104,2025-03-11,Healthcare,Therapy session,120.0,Cash,Debit
+TXN000772,2025-03-11,Food,Coffee and snacks,237.51,Credit Card,Debit
+TXN000801,2025-03-11,Entertainment,Comedy show,1362.97,Credit Card,Debit
+TXN000490,2025-03-11,Food,Restaurant dinner,526.33,UPI,Debit
+TXN000571,2025-03-12,Entertainment,Bowling,811.05,UPI,Debit
+TXN000226,2025-03-12,Transport,Rapido ride,258.9,UPI,Debit
+TXN000764,2025-03-12,Others,Household items,423.15,UPI,Debit
+TXN000456,2025-03-12,Transport,Ola ride,70.71,UPI,Debit
+TXN000053,2025-03-12,Food,Lunch at office canteen,214.62,UPI,Debit
+TXN000997,2025-03-12,Education,Professional certification,10190.75,Debit Card,Debit
+TXN000748,2025-03-12,Food,Weekend brunch,198.92,UPI,Debit
+TXN000001,2025-03-12,Entertainment,Gaming - Steam purchase,4519.54,Debit Card,Debit
+TXN000325,2025-03-12,Transport,Fuel - petrol,49.4,UPI,Debit
+TXN000979,2025-03-13,Transport,Fuel - petrol,15.0,UPI,Debit
+TXN000521,2025-03-13,Food,Street food,35.0,Cash,Debit
+TXN000204,2025-03-13,Bills,Loan EMI,3553.8,UPI,Debit
+TXN000459,2025-03-13,Food,Food delivery - Zomato,239.27,Credit Card,Debit
+TXN000308,2025-03-13,Transport,Rapido ride,90.84,Debit Card,Debit
+TXN000063,2025-03-13,Shopping,Books,150.0,Credit Card,Debit
+TXN000435,2025-03-13,Food,Dinner with friends,650.47,Credit Card,Debit
+TXN000181,2025-03-13,Bills,Electricity bill,3125.67,Debit Card,Debit
+TXN000589,2025-03-14,Transport,Fuel - petrol,233.03,Debit Card,Debit
+TXN000244,2025-03-14,Food,Street food,523.15,UPI,Debit
+TXN000051,2025-03-14,Healthcare,Therapy session,1686.13,UPI,Debit
+TXN000939,2025-03-14,Food,Meal prep supplies,398.76,UPI,Debit
+TXN000462,2025-03-14,Transport,Fuel - diesel,153.53,Credit Card,Debit
+TXN000679,2025-03-14,Food,Lunch at office canteen,537.14,Cash,Debit
+TXN000072,2025-03-15,Transport,Bus pass,1564.42,Credit Card,Debit
+TXN000125,2025-03-15,Transport,Fuel - petrol,208.69,Debit Card,Debit
+TXN000746,2025-03-15,Entertainment,Gaming - Steam purchase,364.55,UPI,Debit
+TXN000156,2025-03-15,Food,Coffee and snacks,207.13,Debit Card,Debit
+TXN000039,2025-03-15,Education,Professional certification,300.0,Debit Card,Debit
+TXN000324,2025-03-15,Others,Salon - haircut,2173.91,Debit Card,Debit
+TXN000332,2025-03-15,Transport,Fuel - diesel,60.27,UPI,Debit
+TXN000143,2025-03-16,Food,Restaurant dinner,35.0,Debit Card,Debit
+TXN000507,2025-03-16,Entertainment,Concert tickets,444.56,Cash,Debit
+TXN000624,2025-03-16,Bills,Gas cylinder,3845.42,Cash,Debit
+TXN000419,2025-03-16,Healthcare,Pharmacy - medicines,2968.95,Cash,Debit
+TXN000522,2025-03-17,Entertainment,Streaming rental,1126.02,UPI,Debit
+TXN000007,2025-03-17,Education,Skill development course,9316.85,Cash,Debit
+TXN000428,2025-03-17,Others,Plant purchase,1048.84,Cash,Debit
+TXN000593,2025-03-17,Healthcare,Eye checkup,1918.47,Cash,Debit
+TXN000892,2025-03-17,Shopping,Accessories,2514.55,Cash,Debit
+TXN000540,2025-03-17,Shopping,Clothing - Myntra,346.22,UPI,Debit
+TXN000172,2025-03-17,Bills,Gas cylinder,1684.19,Cash,Debit
+TXN000906,2025-03-18,Entertainment,Amusement park,827.86,Cash,Debit
+TXN000369,2025-03-18,Transport,Metro card recharge,159.77,Cash,Debit
+TXN000214,2025-03-19,Transport,Bus pass,1470.85,Debit Card,Debit
+TXN000499,2025-03-19,Shopping,Sale purchase,150.0,Credit Card,Debit
+TXN000840,2025-03-19,Transport,Uber ride,128.6,UPI,Debit
+TXN000537,2025-03-19,Shopping,Books,150.0,UPI,Debit
+TXN000410,2025-03-19,Shopping,Home decor,2528.88,Credit Card,Debit
+TXN000900,2025-03-20,Healthcare,Eye checkup,120.0,Debit Card,Credit
+TXN000303,2025-03-20,Others,Household items,1097.83,UPI,Debit
+TXN000703,2025-03-20,Transport,Cab to airport,79.57,Credit Card,Debit
+TXN000467,2025-03-20,Food,Coffee and snacks,472.83,UPI,Debit
+TXN000598,2025-03-20,Food,Weekend brunch,154.25,Debit Card,Debit
+TXN000128,2025-03-20,Food,Meal prep supplies,236.74,Debit Card,Debit
+TXN000919,2025-03-20,Shopping,Home decor,607.13,Credit Card,Debit
+TXN000927,2025-03-20,Shopping,Sale purchase,382.16,Cash,Debit
+TXN000024,2025-03-20,Food,Coffee and snacks,65.05,UPI,Debit
+TXN000483,2025-03-21,Entertainment,Netflix subscription,80.0,Credit Card,Debit
+TXN000935,2025-03-21,Transport,Uber ride,194.0,Credit Card,Debit
+TXN000498,2025-03-21,Transport,Fuel - diesel,130.97,UPI,Debit
+TXN000141,2025-03-21,Bills,Credit card bill,2727.46,UPI,Debit
+TXN000265,2025-03-21,Food,Restaurant dinner,299.49,UPI,Debit
+TXN000788,2025-03-21,Entertainment,Gaming - Steam purchase,1075.51,UPI,Debit
+TXN000239,2025-03-21,Transport,Metro card recharge,650.11,UPI,Debit
+TXN000577,2025-03-21,Transport,Local train pass,173.56,UPI,Debit
+TXN000069,2025-03-22,Entertainment,Netflix subscription,1016.98,Debit Card,Debit
+TXN000415,2025-03-22,Education,Book purchase,4329.26,Net Banking,Credit
+TXN000014,2025-03-22,Education,Certification exam fee,300.0,Debit Card,Debit
+TXN000437,2025-03-22,Transport,Rapido ride,312.86,UPI,Debit
+TXN000364,2025-03-23,Bills,Loan EMI,2901.71,Credit Card,Debit
+TXN000155,2025-03-23,Entertainment,Streaming rental,975.84,Cash,Debit
+TXN000526,2025-03-23,Shopping,Accessories,150.0,UPI,Debit
+TXN000287,2025-03-23,Transport,Ola ride,134.82,UPI,Debit
+TXN000378,2025-03-23,Healthcare,Dental checkup,1475.01,UPI,Debit
+TXN000080,2025-03-23,Transport,Cab to airport,15.0,Credit Card,Debit
+TXN000376,2025-03-24,Shopping,Home decor,150.0,UPI,Debit
+TXN000225,2025-03-24,Entertainment,Amusement park,516.84,UPI,Debit
+TXN000809,2025-03-24,Entertainment,Spotify Premium,1553.45,Credit Card,Debit
+TXN000341,2025-03-24,Food,Coffee and snacks,185.56,UPI,Debit
+TXN000909,2025-03-24,Food,Food delivery - Zomato,479.1,Cash,Debit
+TXN000713,2025-03-24,Food,Dinner with friends,241.02,Debit Card,Debit
+TXN000408,2025-03-25,Food,Weekend brunch,321.52,UPI,Debit
+TXN000844,2025-03-25,Education,University fees,4529.64,UPI,Debit
+TXN000590,2025-03-25,Shopping,Home decor,150.0,UPI,Debit
+TXN000508,2025-03-25,Shopping,Books,150.0,Credit Card,Debit
+TXN000947,2025-03-25,Shopping,Skincare products,150.0,Credit Card,Debit
+TXN000719,2025-03-26,Food,Dinner with friends,277.28,Credit Card,Debit
+TXN000671,2025-03-26,Transport,Cab to airport,274.61,Debit Card,Debit
+TXN000112,2025-03-26,Transport,Fuel - diesel,147.35,Debit Card,Debit
+TXN000314,2025-03-26,Transport,Ola ride,820.84,UPI,Debit
+TXN000975,2025-03-26,Transport,Bike service,105.38,UPI,Credit
+TXN000342,2025-03-26,Transport,Fuel - petrol,174.37,Credit Card,Debit
+TXN000201,2025-03-26,Transport,Ola ride,185.78,UPI,Debit
+TXN000572,2025-03-26,Entertainment,Gaming - Steam purchase,1805.86,UPI,Debit
+TXN000921,2025-03-26,Food,Food delivery - Zomato,564.73,Cash,Debit
+TXN000135,2025-03-26,Entertainment,Bowling,248.35,Debit Card,Debit
+TXN000989,2025-03-27,Education,Workshop registration,2116.14,UPI,Debit
+TXN000336,2025-03-27,Transport,Fuel - petrol,135.29,Credit Card,Debit
+TXN000781,2025-03-28,Food,Weekend brunch,385.54,Credit Card,Debit
+TXN000573,2025-03-28,Shopping,Home decor,2153.85,UPI,Debit
+TXN000309,2025-03-28,Others,Emergency expense,937.68,Cash,Debit
+TXN000233,2025-03-28,Education,Skill development course,3182.29,UPI,Debit
+TXN000469,2025-03-29,Transport,Auto rickshaw,769.86,UPI,Debit
+TXN000974,2025-03-29,Transport,Local train pass,84.74,Debit Card,Debit
+TXN000118,2025-03-29,Shopping,Clothing - Myntra,150.0,Net Banking,Debit
+TXN000102,2025-03-29,Shopping,Amazon purchase,658.71,Cash,Debit
+TXN000654,2025-03-29,Healthcare,Eye checkup,120.0,Credit Card,Debit
+TXN000920,2025-03-29,Food,Weekend brunch,388.82,Debit Card,Debit
+TXN000608,2025-03-30,Healthcare,Eye checkup,120.0,UPI,Debit
+TXN000543,2025-03-30,Shopping,Books,2559.61,UPI,Debit
+TXN000367,2025-03-30,Transport,Ola ride,172.41,Debit Card,Debit
+TXN000856,2025-03-30,Shopping,Accessories,358.51,Debit Card,Debit
+TXN000400,2025-03-30,Food,Lunch at office canteen,597.56,UPI,Debit
+TXN000326,2025-03-30,Shopping,Clothing - Myntra,150.0,UPI,Debit
+TXN000984,2025-03-30,Entertainment,Movie tickets,771.37,Credit Card,Debit
+TXN000488,2025-03-30,Food,Restaurant dinner,133.69,Credit Card,Debit
+TXN000472,2025-03-31,Entertainment,Gaming - Steam purchase,80.0,Credit Card,Debit
+TXN000474,2025-03-31,Food,Weekend brunch,623.37,UPI,Debit
+TXN000207,2025-03-31,Healthcare,Doctor consultation,1972.55,UPI,Debit
+TXN000429,2025-03-31,Bills,Mobile recharge - Airtel,3558.42,UPI,Debit
+TXN000222,2025-03-31,Food,Grocery shopping,35.0,UPI,Debit
+TXN000357,2025-03-31,Bills,Water bill,2481.49,UPI,Debit
+TXN000272,2025-04-01,Transport,Rapido ride,15.0,Net Banking,Debit
+TXN000925,2025-04-01,Transport,Auto rickshaw,269.5,Net Banking,Debit
+TXN000836,2025-04-01,Transport,Fuel - diesel,173.42,Credit Card,Credit
+TXN000716,2025-04-01,Education,Language learning app,7413.21,Credit Card,Debit
+TXN000779,2025-04-01,Food,Food delivery - Zomato,335.11,Debit Card,Debit
+TXN000424,2025-04-01,Healthcare,Diagnostic tests,2657.36,Credit Card,Debit
+TXN000539,2025-04-02,Entertainment,Gaming - Steam purchase,1403.78,Debit Card,Debit
+TXN000834,2025-04-02,Food,Street food,196.44,Debit Card,Debit
+TXN000057,2025-04-02,Bills,Mobile recharge - Jio,1660.78,Debit Card,Debit
+TXN000513,2025-04-02,Food,Weekend brunch,302.21,Credit Card,Debit
+TXN000865,2025-04-03,Entertainment,Netflix subscription,432.33,UPI,Debit
+TXN000702,2025-04-03,Healthcare,Diagnostic tests,2773.51,Debit Card,Debit
+TXN000479,2025-04-03,Bills,Gas cylinder,20418.23,Cash,Debit
+TXN000712,2025-04-03,Food,Weekend brunch,330.66,Credit Card,Debit
+TXN000219,2025-04-03,Transport,Auto rickshaw,101.46,UPI,Debit
+TXN000182,2025-04-03,Transport,Auto rickshaw,64.28,Net Banking,Debit
+TXN000554,2025-04-03,Bills,Electricity bill,2754.42,UPI,Debit
+TXN000946,2025-04-04,Bills,DTH recharge,1429.92,UPI,Debit
+TXN000417,2025-04-04,Shopping,Flipkart order,4602.3,Cash,Debit
+TXN000448,2025-04-04,Shopping,Shoes,150.0,Cash,Debit
+TXN000536,2025-04-04,Healthcare,Pharmacy - medicines,1271.1,UPI,Debit
+TXN000097,2025-04-05,Food,Grocery shopping,409.22,Credit Card,Credit
+TXN000440,2025-04-06,Food,Grocery shopping,338.89,Credit Card,Debit
+TXN000858,2025-04-06,Bills,Internet - broadband,2971.42,Debit Card,Debit
+TXN000505,2025-04-06,Transport,Cab to airport,84.94,Net Banking,Debit
+TXN000251,2025-04-06,Food,Coffee and snacks,97.82,UPI,Debit
+TXN000346,2025-04-06,Transport,Bike service,173.2,Debit Card,Debit
+TXN000549,2025-04-07,Food,Grocery shopping,424.23,Debit Card,Debit
+TXN000838,2025-04-07,Food,Restaurant dinner,150.33,Cash,Debit
+TXN000321,2025-04-07,Others,Pet care,577.6,Net Banking,Debit
+TXN000099,2025-04-07,Shopping,Gift for friend,1510.23,Cash,Debit
+TXN000356,2025-04-07,Transport,Bike service,49.75,UPI,Credit
+TXN000246,2025-04-08,Transport,Local train pass,116.55,Credit Card,Credit
+TXN000986,2025-04-08,Healthcare,Health checkup,120.0,Credit Card,Debit
+TXN000093,2025-04-08,Food,Food delivery - Swiggy,209.59,Debit Card,Debit
+TXN000009,2025-04-08,Bills,Mobile recharge - Airtel,2030.53,Credit Card,Debit
+TXN000780,2025-04-08,Healthcare,Therapy session,2131.01,UPI,Debit
+TXN000866,2025-04-08,Entertainment,Event tickets,567.38,Net Banking,Debit
+TXN000268,2025-04-09,Transport,Fuel - diesel,15.0,Net Banking,Debit
+TXN000018,2025-04-09,Entertainment,Bowling,988.55,Credit Card,Debit
+TXN000653,2025-04-09,Entertainment,Bowling,638.67,Net Banking,Debit
+TXN000399,2025-04-09,Entertainment,Spotify Premium,731.28,Debit Card,Debit
+TXN000179,2025-04-10,Food,Street food,297.07,UPI,Debit
+TXN000883,2025-04-10,Healthcare,Vitamins and supplements,465.84,Credit Card,Debit
+TXN000405,2025-04-10,Bills,Gas cylinder,2049.93,UPI,Debit
+TXN000686,2025-04-10,Food,Street food,492.6,Credit Card,Debit
+TXN000086,2025-04-10,Food,Meal prep supplies,249.65,Cash,Debit
+TXN000506,2025-04-11,Food,Dinner with friends,252.57,Credit Card,Debit
+TXN000484,2025-04-11,Bills,Loan EMI,2703.46,Credit Card,Debit
+TXN000154,2025-04-12,Shopping,Festival shopping,1964.51,UPI,Debit
+TXN000839,2025-04-12,Others,Donation,1287.46,Debit Card,Credit
+TXN000461,2025-04-12,Bills,Mobile recharge - Jio,4464.73,Net Banking,Debit
+TXN000277,2025-04-12,Transport,Fuel - diesel,169.91,Credit Card,Debit
+TXN000425,2025-04-13,Others,Pet care,1016.3,Net Banking,Debit
+TXN000198,2025-04-13,Transport,Bike service,165.37,Debit Card,Debit
+TXN000299,2025-04-13,Others,Repairs,1150.29,Debit Card,Debit
+TXN000193,2025-04-13,Food,Weekend brunch,392.82,Debit Card,Debit
+TXN000985,2025-04-13,Food,Street food,349.28,UPI,Debit
+TXN000070,2025-04-14,Shopping,Sale purchase,209.76,UPI,Debit
+TXN000090,2025-04-14,Shopping,Sale purchase,2526.53,UPI,Debit
+TXN000137,2025-04-14,Shopping,Shoes,150.0,Cash,Debit
+TXN000735,2025-04-15,Food,Food delivery - Zomato,555.83,UPI,Debit
+TXN000407,2025-04-15,Transport,Auto rickshaw,43.24,UPI,Debit
+TXN000109,2025-04-15,Food,Street food,401.51,Credit Card,Debit
+TXN000058,2025-04-15,Shopping,Accessories,881.58,Debit Card,Debit
+TXN000570,2025-04-16,Bills,Mobile recharge - Airtel,2148.49,UPI,Debit
+TXN000983,2025-04-16,Bills,DTH recharge,1533.02,UPI,Debit
+TXN000319,2025-04-16,Food,Restaurant dinner,414.83,Debit Card,Debit
+TXN000992,2025-04-16,Food,Dinner with friends,35.0,Credit Card,Debit
+TXN000911,2025-04-16,Bills,Credit card bill,2192.22,UPI,Debit
+TXN000720,2025-04-16,Food,Lunch at office canteen,338.61,UPI,Debit
+TXN000085,2025-04-17,Food,Weekend brunch,188.3,UPI,Debit
+TXN000964,2025-04-17,Bills,Internet - broadband,3209.0,UPI,Debit
+TXN000334,2025-04-17,Food,Grocery shopping,214.57,Cash,Debit
+TXN000575,2025-04-17,Healthcare,Therapy session,2444.11,Credit Card,Debit
+TXN000615,2025-04-17,Food,Street food,839.15,UPI,Debit
+TXN000568,2025-04-17,Transport,Metro card recharge,49.19,UPI,Debit
+TXN000170,2025-04-17,Food,Grocery shopping,199.25,UPI,Debit
+TXN000830,2025-04-17,Transport,Fuel - diesel,121.82,Debit Card,Debit
+TXN000088,2025-04-18,Shopping,Shoes,2157.5,Debit Card,Debit
+TXN000002,2025-04-19,Bills,Electricity bill,2361.74,UPI,Debit
+TXN000163,2025-04-19,Transport,Fuel - petrol,265.86,Credit Card,Debit
+TXN000660,2025-04-19,Transport,Uber ride,135.56,Credit Card,Debit
+TXN000449,2025-04-19,Healthcare,Pharmacy - medicines,429.2,Debit Card,Debit
+TXN000359,2025-04-19,Transport,Local train pass,182.27,UPI,Debit
+TXN000670,2025-04-20,Transport,Fuel - petrol,259.15,Credit Card,Debit
+TXN000796,2025-04-21,Transport,Fuel - petrol,1528.07,Debit Card,Debit
+TXN000215,2025-04-21,Food,Grocery shopping,286.95,UPI,Debit
+TXN000565,2025-04-22,Transport,Bus pass,270.12,Net Banking,Debit
+TXN000610,2025-04-22,Transport,Ola ride,299.6,Net Banking,Debit
+TXN000959,2025-04-22,Entertainment,Amusement park,1141.86,Net Banking,Debit
+TXN000486,2025-04-22,Food,Dinner with friends,65.55,Credit Card,Debit
+TXN000797,2025-04-22,Food,Weekend brunch,342.09,UPI,Debit
+TXN000792,2025-04-22,Healthcare,Emergency room visit,1511.53,Credit Card,Debit
+TXN000626,2025-04-23,Food,Meal prep supplies,247.76,UPI,Debit
+TXN000152,2025-04-23,Shopping,Flipkart order,2192.9,Credit Card,Debit
+TXN000630,2025-04-23,Transport,Metro card recharge,259.42,Credit Card,Debit
+TXN000083,2025-04-23,Transport,Auto rickshaw,297.79,Debit Card,Debit
+TXN000817,2025-04-23,Entertainment,Gaming - Steam purchase,960.23,UPI,Debit
+TXN000891,2025-04-23,Others,Plant purchase,1156.39,Cash,Debit
+TXN000169,2025-04-23,Entertainment,Movie tickets,652.77,Credit Card,Debit
+TXN000243,2025-04-23,Entertainment,Movie tickets,1102.99,UPI,Debit
+TXN000327,2025-04-24,Healthcare,Eye checkup,2937.17,Debit Card,Debit
+TXN000954,2025-04-24,Shopping,Clothing - Myntra,4387.53,UPI,Debit
+TXN000940,2025-04-24,Entertainment,Movie tickets,461.55,UPI,Debit
+TXN000857,2025-04-24,Food,Meal prep supplies,183.53,UPI,Debit
+TXN000133,2025-04-24,Food,Food delivery - Swiggy,137.54,UPI,Debit
+TXN000445,2025-04-24,Transport,Cab to airport,19.55,UPI,Debit
+TXN000807,2025-04-24,Healthcare,Dental checkup,1533.2,Debit Card,Debit
+TXN000639,2025-04-24,Bills,Loan EMI,1210.04,UPI,Debit
+TXN000879,2025-04-24,Transport,Ola ride,148.36,Cash,Debit
+TXN000054,2025-04-24,Entertainment,Event tickets,1167.01,Debit Card,Debit
+TXN000667,2025-04-24,Healthcare,Dental checkup,817.53,Cash,Debit
+TXN000677,2025-04-25,Food,Coffee and snacks,127.88,Cash,Debit
+TXN000279,2025-04-25,Shopping,Electronics,1639.6,Net Banking,Debit
+TXN000271,2025-04-25,Shopping,Accessories,4382.55,Debit Card,Debit
+TXN000987,2025-04-25,Bills,DTH recharge,25591.59,Net Banking,Debit
+TXN000680,2025-04-25,Shopping,Skincare products,4043.11,UPI,Debit
+TXN000110,2025-04-25,Transport,Uber ride,142.56,UPI,Debit
+TXN000371,2025-04-26,Food,Food delivery - Zomato,354.9,UPI,Debit
+TXN000402,2025-04-26,Food,Street food,230.12,UPI,Debit
+TXN000106,2025-04-26,Education,Certification exam fee,4616.2,Debit Card,Debit
+TXN000276,2025-04-26,Food,Food delivery - Zomato,442.42,UPI,Debit
+TXN000458,2025-04-26,Shopping,Flipkart order,150.0,Credit Card,Debit
+TXN000663,2025-04-26,Transport,Auto rickshaw,146.72,Credit Card,Debit
+TXN000644,2025-04-26,Transport,Auto rickshaw,15.0,UPI,Debit
+TXN000726,2025-04-27,Healthcare,Therapy session,924.02,Credit Card,Debit
+TXN000751,2025-04-27,Food,Weekend brunch,165.35,Credit Card,Debit
+TXN000144,2025-04-27,Transport,Local train pass,168.46,UPI,Debit
+TXN000623,2025-04-27,Education,Workshop registration,10528.1,UPI,Debit
+TXN000491,2025-04-27,Transport,Local train pass,149.2,UPI,Debit
+TXN000889,2025-04-27,Food,Lunch at office canteen,468.13,Cash,Debit
+TXN000643,2025-04-27,Bills,Gas cylinder,2240.41,Credit Card,Debit
+TXN000311,2025-04-27,Shopping,Clothing - Myntra,1064.64,Credit Card,Debit
+TXN000842,2025-04-28,Transport,Fuel - diesel,217.48,UPI,Debit
+TXN000438,2025-04-28,Food,Meal prep supplies,73.98,UPI,Debit
+TXN000602,2025-04-28,Transport,Metro card recharge,57.78,UPI,Debit
+TXN000264,2025-04-28,Food,Lunch at office canteen,145.12,UPI,Debit
+TXN000567,2025-04-28,Shopping,Amazon purchase,150.0,Debit Card,Debit
+TXN000338,2025-04-28,Food,Food delivery - Swiggy,285.72,Debit Card,Debit
+TXN000092,2025-04-29,Food,Grocery shopping,543.73,UPI,Debit
+TXN000519,2025-04-29,Shopping,Amazon purchase,1698.66,UPI,Debit
+TXN000427,2025-04-29,Food,Meal prep supplies,157.02,Debit Card,Debit
+TXN000035,2025-04-29,Food,Coffee and snacks,514.51,Cash,Debit
+TXN000923,2025-04-29,Bills,DTH recharge,2632.97,Cash,Debit
+TXN000790,2025-04-30,Education,Study material,300.0,Cash,Debit
+TXN000587,2025-04-30,Shopping,Home decor,581.28,Debit Card,Debit
+TXN000600,2025-05-01,Transport,Bus pass,187.73,Credit Card,Debit
+TXN000260,2025-05-01,Transport,Uber ride,227.46,Credit Card,Credit
+TXN000527,2025-05-01,Healthcare,Emergency room visit,120.0,UPI,Debit
+TXN000945,2025-05-01,Entertainment,Gaming - Steam purchase,1907.98,Cash,Debit
+TXN000330,2025-05-01,Food,Dinner with friends,475.67,Debit Card,Debit
+TXN000480,2025-05-01,Shopping,Flipkart order,3739.15,UPI,Debit
+TXN000076,2025-05-02,Food,Meal prep supplies,514.38,Cash,Debit
+TXN000676,2025-05-02,Others,Emergency expense,50.0,Cash,Credit
+TXN000977,2025-05-02,Transport,Rapido ride,104.77,UPI,Debit
+TXN000776,2025-05-02,Food,Dinner with friends,35.96,UPI,Debit
+TXN000581,2025-05-02,Transport,Rapido ride,183.85,Credit Card,Debit
+TXN000595,2025-05-02,Entertainment,Amusement park,1422.52,Credit Card,Debit
+TXN000087,2025-05-03,Bills,Electricity bill,3415.4,Cash,Debit
+TXN000375,2025-05-03,Food,Coffee and snacks,780.64,Debit Card,Debit
+TXN000628,2025-05-03,Bills,DTH recharge,2374.21,Credit Card,Debit
+TXN000286,2025-05-03,Shopping,Shoes,150.0,UPI,Debit
+TXN000882,2025-05-03,Shopping,Clothing - Myntra,438.26,Credit Card,Debit
+TXN000547,2025-05-03,Transport,Rapido ride,207.71,Debit Card,Debit
+TXN000724,2025-05-04,Entertainment,Spotify Premium,1245.96,UPI,Debit
+TXN000738,2025-05-04,Food,Food delivery - Swiggy,546.54,Net Banking,Debit
+TXN000763,2025-05-04,Transport,Fuel - diesel,406.01,Credit Card,Debit
+TXN000411,2025-05-04,Transport,Auto rickshaw,221.16,UPI,Debit
+TXN000525,2025-05-05,Shopping,Books,150.0,Cash,Debit
+TXN000698,2025-05-05,Food,Food delivery - Zomato,99.78,UPI,Debit
+TXN000040,2025-05-05,Bills,Internet - broadband,2696.86,UPI,Debit
+TXN000816,2025-05-05,Transport,Bus pass,15.0,UPI,Debit
+TXN000538,2025-05-05,Education,Language learning app,1461.78,UPI,Credit
+TXN000711,2025-05-05,Shopping,Electronics,1922.03,UPI,Debit
+TXN000025,2025-05-05,Education,Udemy course,822.47,Net Banking,Debit
+TXN000576,2025-05-05,Food,Restaurant dinner,35.0,Cash,Debit
+TXN000140,2025-05-05,Shopping,Flipkart order,150.0,UPI,Debit
+TXN000382,2025-05-06,Transport,Cab to airport,90.06,UPI,Debit
+TXN000827,2025-05-06,Entertainment,Event tickets,1747.74,Credit Card,Debit
+TXN000383,2025-05-06,Food,Grocery shopping,35.0,Cash,Debit
+TXN000416,2025-05-06,Shopping,Accessories,150.0,Debit Card,Debit
+TXN000107,2025-05-07,Entertainment,Amusement park,1931.71,UPI,Debit
+TXN000646,2025-05-07,Food,Grocery shopping,295.46,Cash,Debit
+TXN000151,2025-05-07,Bills,Electricity bill,2750.49,UPI,Credit
+TXN000447,2025-05-07,Bills,Credit card bill,2866.6,Credit Card,Debit
+TXN000804,2025-05-08,Food,Food delivery - Zomato,257.54,Credit Card,Debit
+TXN000814,2025-05-08,Healthcare,Pharmacy - medicines,1494.83,Debit Card,Debit
+TXN000278,2025-05-08,Food,Restaurant dinner,229.96,UPI,Debit
+TXN000902,2025-05-08,Food,Restaurant dinner,271.33,Cash,Debit
+TXN000640,2025-05-08,Transport,Ola ride,20.49,UPI,Debit
+TXN000915,2025-05-08,Transport,Cab to airport,140.47,Cash,Debit
+TXN000729,2025-05-09,Food,Dinner with friends,242.05,UPI,Debit
+TXN000766,2025-05-09,Transport,Fuel - diesel,79.68,UPI,Debit
+TXN000870,2025-05-09,Entertainment,Concert tickets,2006.12,Cash,Debit
+TXN000171,2025-05-09,Bills,Mobile recharge - Airtel,1610.49,Cash,Debit
+TXN000969,2025-05-09,Transport,Fuel - petrol,145.98,UPI,Debit
+TXN000310,2025-05-09,Food,Lunch at office canteen,309.56,UPI,Debit
+TXN000230,2025-05-09,Food,Grocery shopping,485.92,Net Banking,Debit
+TXN000146,2025-05-10,Transport,Fuel - petrol,228.18,Cash,Debit
+TXN000349,2025-05-10,Food,Coffee and snacks,206.31,Credit Card,Debit
+TXN000638,2025-05-10,Shopping,Electronics,1646.64,Credit Card,Debit
+TXN000052,2025-05-10,Entertainment,Streaming rental,568.95,UPI,Debit
+TXN000066,2025-05-11,Bills,Water bill,3856.24,UPI,Debit
+TXN000313,2025-05-11,Shopping,Shoes,3150.83,Credit Card,Debit
+TXN000588,2025-05-11,Shopping,Festival shopping,150.0,Net Banking,Debit
+TXN000426,2025-05-11,Food,Restaurant dinner,623.73,Credit Card,Debit
+TXN000655,2025-05-12,Transport,Fuel - petrol,407.34,Cash,Debit
+TXN000377,2025-05-12,Shopping,Skincare products,3244.64,Credit Card,Debit
+TXN000721,2025-05-12,Transport,Uber ride,180.78,Cash,Debit
+TXN000340,2025-05-12,Bills,Gas cylinder,1936.28,UPI,Debit
+TXN000269,2025-05-13,Transport,Fuel - petrol,106.0,Cash,Debit
+TXN000722,2025-05-13,Food,Weekend brunch,35.0,Credit Card,Debit
+TXN000932,2025-05-13,Bills,Society maintenance,4381.16,Net Banking,Debit
+TXN000248,2025-05-13,Shopping,Flipkart order,193.34,UPI,Debit
+TXN000028,2025-05-13,Entertainment,Streaming rental,1025.42,UPI,Debit
+TXN000497,2025-05-13,Education,Online course - Coursera,300.0,Net Banking,Debit
+TXN000933,2025-05-14,Food,Dinner with friends,60.4,UPI,Debit
+TXN000744,2025-05-14,Others,Salon - spa,520.87,Debit Card,Debit
+TXN000808,2025-05-14,Transport,Ola ride,102.13,Net Banking,Debit
+TXN000931,2025-05-15,Shopping,Home decor,389.6,Debit Card,Debit
+TXN000232,2025-05-15,Healthcare,Emergency room visit,1524.69,Credit Card,Debit
+TXN000190,2025-05-15,Food,Dinner with friends,47.03,Debit Card,Debit
+TXN000854,2025-05-15,Food,Coffee and snacks,587.8,UPI,Debit
+TXN000259,2025-05-15,Transport,Local train pass,194.38,Credit Card,Credit
+TXN000241,2025-05-15,Transport,Uber ride,70.75,Debit Card,Debit
+TXN000607,2025-05-16,Food,Coffee and snacks,195.24,UPI,Debit
+TXN000023,2025-05-16,Healthcare,Doctor consultation,1301.29,Credit Card,Debit
+TXN000348,2025-05-16,Bills,Gas cylinder,1092.54,UPI,Debit
+TXN000011,2025-05-17,Food,Coffee and snacks,257.32,UPI,Debit
+TXN000867,2025-05-17,Shopping,Flipkart order,2071.73,UPI,Debit
+TXN000687,2025-05-17,Food,Lunch at office canteen,301.93,Credit Card,Debit
+TXN000423,2025-05-18,Shopping,Accessories,1002.07,Credit Card,Debit
+TXN000736,2025-05-18,Transport,Bike service,197.26,Credit Card,Debit
+TXN000561,2025-05-18,Bills,Society maintenance,2789.77,Cash,Debit
+TXN000388,2025-05-18,Food,Food delivery - Swiggy,725.23,UPI,Debit
+TXN000888,2025-05-18,Education,Study material,1562.83,Credit Card,Debit
+TXN000510,2025-05-18,Transport,Fuel - diesel,66.9,Net Banking,Debit
+TXN000753,2025-05-18,Bills,Loan EMI,1524.13,UPI,Debit
+TXN000027,2025-05-19,Transport,Bus pass,34.9,Debit Card,Debit
+TXN000791,2025-05-19,Food,Grocery shopping,435.92,Credit Card,Debit
+TXN000821,2025-05-19,Transport,Fuel - diesel,98.27,Credit Card,Debit
+TXN000396,2025-05-20,Entertainment,Comedy show,518.49,Debit Card,Debit
+TXN000691,2025-05-20,Healthcare,Eye checkup,658.55,Net Banking,Debit
+TXN000668,2025-05-20,Entertainment,Comedy show,1702.4,UPI,Debit
+TXN000524,2025-05-20,Transport,Uber ride,207.06,Net Banking,Debit
+TXN000148,2025-05-20,Transport,Bike service,17.95,Credit Card,Debit
+TXN000026,2025-05-21,Food,Grocery shopping,372.18,UPI,Debit
+TXN000904,2025-05-21,Entertainment,Concert tickets,9557.3,Credit Card,Debit
+TXN000081,2025-05-21,Transport,Cab to airport,128.03,Cash,Debit
+TXN000418,2025-05-21,Others,Donation,592.54,Net Banking,Debit
+TXN000835,2025-05-21,Food,Weekend brunch,343.06,Credit Card,Debit
+TXN000697,2025-05-21,Others,Gift,760.91,UPI,Debit
+TXN000195,2025-05-21,Shopping,Sale purchase,1846.36,UPI,Credit
+TXN000620,2025-05-21,Transport,Cab to airport,172.39,Cash,Debit
+TXN000136,2025-05-21,Education,Online course - Coursera,9199.74,Credit Card,Debit
+TXN000282,2025-05-21,Entertainment,Event tickets,1197.28,UPI,Debit
+TXN000656,2025-05-22,Shopping,Festival shopping,1618.44,UPI,Debit
+TXN000285,2025-05-22,Transport,Metro card recharge,363.3,Credit Card,Debit
+TXN000475,2025-05-22,Shopping,Accessories,4789.94,Credit Card,Debit
+TXN000288,2025-05-22,Transport,Ola ride,208.83,Credit Card,Debit
+TXN000197,2025-05-22,Bills,Mobile recharge - Jio,1616.14,UPI,Debit
+TXN000012,2025-05-23,Others,Salon - haircut,127.42,Debit Card,Debit
+TXN000442,2025-05-23,Entertainment,Spotify Premium,780.38,Credit Card,Debit
+TXN000370,2025-05-23,Transport,Local train pass,72.7,UPI,Debit
+TXN000234,2025-05-23,Shopping,Festival shopping,196.8,UPI,Debit
+TXN000444,2025-05-24,Food,Restaurant dinner,332.18,Debit Card,Debit
+TXN000328,2025-05-24,Bills,Mobile recharge - Airtel,3291.66,UPI,Debit
+TXN000961,2025-05-24,Others,Pet care,3598.8,UPI,Debit
+TXN000853,2025-05-24,Food,Coffee and snacks,222.52,Credit Card,Debit
+TXN000409,2025-05-24,Healthcare,Dental checkup,1380.44,Credit Card,Debit
+TXN000391,2025-05-25,Shopping,Electronics,150.0,Net Banking,Debit
+TXN000120,2025-05-25,Entertainment,Concert tickets,1251.16,UPI,Debit
+TXN000710,2025-05-25,Food,Grocery shopping,689.29,Debit Card,Debit
+TXN000101,2025-05-25,Entertainment,Movie tickets,80.0,UPI,Debit
+TXN000398,2025-05-25,Education,Certification exam fee,8415.49,Credit Card,Debit
+TXN000395,2025-05-26,Education,University fees,7717.76,UPI,Debit
+TXN000696,2025-05-26,Food,Lunch at office canteen,288.09,Cash,Debit
+TXN000541,2025-05-26,Healthcare,Doctor consultation,2453.54,UPI,Debit
+TXN000819,2025-05-26,Transport,Metro card recharge,158.23,Credit Card,Debit
+TXN000775,2025-05-26,Transport,Uber ride,212.18,UPI,Debit
+TXN000970,2025-05-26,Shopping,Skincare products,150.0,Debit Card,Debit
+TXN000952,2025-05-26,Transport,Fuel - diesel,185.21,Credit Card,Debit
+TXN000594,2025-05-27,Healthcare,Dental checkup,1700.49,UPI,Debit
+TXN000295,2025-05-27,Shopping,Gift for friend,2214.03,Credit Card,Debit
+TXN000258,2025-05-27,Food,Weekend brunch,208.47,UPI,Debit
+TXN000563,2025-05-27,Transport,Ola ride,237.11,Net Banking,Debit
+TXN000953,2025-05-27,Entertainment,Streaming rental,80.0,UPI,Debit
+TXN000149,2025-05-27,Food,Weekend brunch,454.39,UPI,Debit
+TXN000855,2025-05-28,Transport,Auto rickshaw,292.05,UPI,Debit
+TXN000633,2025-05-28,Entertainment,Comedy show,705.2,UPI,Credit
+TXN000765,2025-05-28,Transport,Metro card recharge,264.93,UPI,Debit
+TXN000302,2025-05-28,Food,Food delivery - Zomato,237.96,UPI,Debit
+TXN000257,2025-05-28,Transport,Bus pass,276.69,Debit Card,Debit
+TXN000316,2025-05-29,Entertainment,Comedy show,812.6,UPI,Debit
+TXN000768,2025-05-29,Food,Dinner with friends,704.16,UPI,Debit
+TXN000224,2025-05-29,Transport,Cab to airport,15.0,Debit Card,Debit
+TXN000111,2025-05-29,Entertainment,Amusement park,80.0,Credit Card,Debit
+TXN000353,2025-05-29,Bills,Water bill,3357.66,UPI,Debit
+TXN000016,2025-05-30,Shopping,Gift for friend,375.42,UPI,Credit
+TXN000700,2025-05-30,Entertainment,Spotify Premium,689.06,Credit Card,Debit
+TXN000812,2025-05-30,Food,Dinner with friends,262.05,UPI,Debit
+TXN000651,2025-05-30,Transport,Cab to airport,334.9,Cash,Debit
+TXN000175,2025-05-30,Entertainment,Bowling,966.01,Cash,Debit
+TXN000750,2025-05-30,Healthcare,Physiotherapy,120.0,UPI,Debit
+TXN000403,2025-05-30,Shopping,Festival shopping,1510.49,UPI,Debit
+TXN000509,2025-05-30,Education,Udemy course,3194.09,UPI,Debit
+TXN000122,2025-05-31,Transport,Bike service,59.06,UPI,Debit
+TXN000560,2025-05-31,Bills,Mobile recharge - Jio,2079.02,Credit Card,Debit
+TXN000784,2025-05-31,Bills,Credit card bill,3110.59,Net Banking,Debit
+TXN000186,2025-05-31,Bills,Mobile recharge - Jio,3214.0,Cash,Debit
+TXN000180,2025-05-31,Entertainment,Spotify Premium,2432.1,Cash,Debit
+TXN000649,2025-05-31,Education,Udemy course,2076.26,Debit Card,Debit
+TXN000895,2025-06-01,Transport,Bus pass,288.22,Cash,Debit
+TXN000366,2025-06-01,Shopping,Sale purchase,697.56,Cash,Debit
+TXN000950,2025-06-01,Shopping,Gift for friend,1986.68,UPI,Debit
+TXN000105,2025-06-01,Transport,Fuel - petrol,133.87,UPI,Debit
+TXN000439,2025-06-01,Bills,Water bill,796.62,Debit Card,Debit
+TXN000531,2025-06-01,Healthcare,Doctor consultation,2157.89,Debit Card,Debit
+TXN000850,2025-06-02,Others,Miscellaneous,75.2,Credit Card,Debit
+TXN000955,2025-06-02,Transport,Bike service,141.78,UPI,Debit
+TXN000614,2025-06-02,Healthcare,Doctor consultation,120.0,Debit Card,Debit
+TXN000108,2025-06-02,Bills,Mobile recharge - Airtel,2674.58,Credit Card,Debit
+TXN000187,2025-06-02,Healthcare,Doctor consultation,1909.86,UPI,Credit
+TXN000550,2025-06-02,Bills,Loan EMI,1896.01,Cash,Debit
+TXN000121,2025-06-02,Transport,Rapido ride,229.1,UPI,Debit
+TXN000592,2025-06-03,Bills,DTH recharge,2022.34,Debit Card,Debit
+TXN000820,2025-06-03,Transport,Local train pass,256.55,UPI,Debit
+TXN000235,2025-06-04,Bills,Internet - broadband,4643.94,UPI,Debit
+TXN000874,2025-06-04,Transport,Fuel - diesel,76.91,UPI,Debit
+TXN000533,2025-06-04,Food,Coffee and snacks,336.78,UPI,Debit
+TXN000196,2025-06-04,Transport,Bike service,188.53,UPI,Debit
+TXN000689,2025-06-05,Shopping,Flipkart order,2921.92,UPI,Debit
+TXN000887,2025-06-05,Transport,Bike service,208.39,Debit Card,Debit
+TXN000551,2025-06-05,Transport,Bike service,158.66,UPI,Debit
+TXN000452,2025-06-06,Entertainment,Bowling,1373.09,UPI,Debit
+TXN000799,2025-06-06,Transport,Ola ride,152.83,UPI,Debit
+TXN000049,2025-06-06,Bills,Society maintenance,2843.62,Credit Card,Debit
+TXN000301,2025-06-07,Food,Weekend brunch,184.2,UPI,Debit
+TXN000228,2025-06-07,Bills,Loan EMI,1422.26,Credit Card,Debit
+TXN000434,2025-06-07,Entertainment,Gaming - Steam purchase,1230.53,UPI,Debit
+TXN000605,2025-06-07,Healthcare,Health checkup,1820.15,Credit Card,Debit
+TXN000412,2025-06-07,Healthcare,Dental checkup,120.0,Credit Card,Debit
+TXN000401,2025-06-07,Food,Meal prep supplies,35.0,UPI,Debit
+TXN000317,2025-06-08,Transport,Bike service,218.2,UPI,Debit
+TXN000859,2025-06-08,Food,Grocery shopping,239.56,Cash,Debit
+TXN000413,2025-06-08,Food,Weekend brunch,43.18,Cash,Debit
+TXN000618,2025-06-08,Bills,Water bill,3225.77,UPI,Debit
+TXN000293,2025-06-09,Transport,Rapido ride,91.06,UPI,Debit
+TXN000914,2025-06-09,Shopping,Books,4654.91,Cash,Debit
+TXN000967,2025-06-09,Entertainment,Spotify Premium,394.16,Credit Card,Debit
+TXN000047,2025-06-09,Education,Skill development course,9236.97,UPI,Debit
+TXN000205,2025-06-09,Transport,Rapido ride,15.0,Debit Card,Debit
+TXN000978,2025-06-09,Others,Donation,50.0,UPI,Debit
+TXN000962,2025-06-10,Transport,Fuel - diesel,282.92,Debit Card,Debit
+TXN000126,2025-06-10,Entertainment,Comedy show,2114.27,Debit Card,Debit
+TXN000926,2025-06-10,Food,Restaurant dinner,45.36,Cash,Debit
+TXN000315,2025-06-11,Bills,Electricity bill,3805.48,Credit Card,Debit
+TXN000912,2025-06-11,Food,Restaurant dinner,393.83,Net Banking,Debit
+TXN000603,2025-06-11,Healthcare,Diagnostic tests,2504.41,UPI,Debit
+TXN000774,2025-06-11,Transport,Local train pass,247.26,Credit Card,Debit
+TXN000385,2025-06-11,Healthcare,Dental checkup,120.0,UPI,Debit
+TXN000208,2025-06-12,Entertainment,Movie tickets,1108.27,UPI,Debit
+TXN000420,2025-06-12,Transport,Fuel - petrol,156.75,UPI,Debit
+TXN000580,2025-06-12,Bills,Water bill,3643.75,Debit Card,Debit
+TXN000837,2025-06-12,Bills,DTH recharge,4050.5,Cash,Debit
+TXN000103,2025-06-12,Food,Street food,281.46,Debit Card,Debit
+TXN000645,2025-06-12,Food,Food delivery - Swiggy,300.85,Credit Card,Debit
+TXN000117,2025-06-13,Shopping,Skincare products,1430.58,UPI,Debit
+TXN000918,2025-06-13,Shopping,Electronics,1873.22,UPI,Debit
+TXN000544,2025-06-13,Food,Food delivery - Zomato,638.31,UPI,Debit
+TXN000542,2025-06-13,Bills,Loan EMI,1370.29,UPI,Debit
+TXN000745,2025-06-13,Education,University fees,5070.64,UPI,Debit
+TXN000988,2025-06-13,Food,Food delivery - Zomato,525.47,Net Banking,Debit
+TXN000022,2025-06-13,Food,Restaurant dinner,304.84,Credit Card,Debit
+TXN000296,2025-06-14,Bills,Mobile recharge - Airtel,1807.09,Credit Card,Debit
+TXN000557,2025-06-14,Bills,Credit card bill,2012.39,UPI,Debit
+TXN000020,2025-06-14,Transport,Fuel - diesel,15.0,UPI,Debit
+TXN000237,2025-06-14,Food,Food delivery - Zomato,35.0,Cash,Debit
+TXN000586,2025-06-14,Shopping,Home decor,1996.44,UPI,Debit
+TXN000275,2025-06-15,Food,Food delivery - Zomato,153.7,UPI,Debit
+TXN000046,2025-06-15,Shopping,Home decor,150.0,Credit Card,Debit
+TXN000965,2025-06-15,Food,Lunch at office canteen,1235.23,Cash,Debit
+TXN000893,2025-06-15,Education,University fees,7266.7,UPI,Debit
+TXN000355,2025-06-15,Healthcare,Health checkup,1171.48,UPI,Debit
+TXN000477,2025-06-15,Food,Lunch at office canteen,465.31,Debit Card,Debit
+TXN000127,2025-06-15,Transport,Metro card recharge,50.95,Cash,Debit
+TXN000783,2025-06-15,Shopping,Gift for friend,2260.4,UPI,Debit
+TXN000692,2025-06-15,Entertainment,Amusement park,1495.6,Net Banking,Debit
+TXN000664,2025-06-15,Transport,Local train pass,95.66,UPI,Debit
+TXN000266,2025-06-15,Transport,Bus pass,25.22,UPI,Debit
+TXN000613,2025-06-16,Food,Lunch at office canteen,405.99,UPI,Debit
+TXN000465,2025-06-16,Others,Salon - spa,410.14,UPI,Debit
+TXN000095,2025-06-16,Shopping,Amazon purchase,715.78,Debit Card,Debit
+TXN000414,2025-06-16,Shopping,Accessories,4055.35,UPI,Debit
+TXN000305,2025-06-17,Transport,Ola ride,147.91,Credit Card,Debit
+TXN000905,2025-06-17,Food,Food delivery - Zomato,388.22,UPI,Debit
+TXN000153,2025-06-17,Healthcare,Diagnostic tests,179.96,UPI,Debit
+TXN000642,2025-06-17,Bills,Society maintenance,4169.02,Credit Card,Debit
+TXN000715,2025-06-17,Entertainment,Netflix subscription,777.42,Credit Card,Debit
+TXN000864,2025-06-17,Entertainment,Movie tickets,1877.53,UPI,Debit
+TXN000223,2025-06-17,Food,Dinner with friends,487.25,UPI,Debit
+TXN000495,2025-06-17,Transport,Bike service,302.31,UPI,Debit
+TXN000236,2025-06-17,Food,Weekend brunch,476.78,UPI,Debit
+TXN000392,2025-06-17,Entertainment,Movie tickets,1095.15,UPI,Debit
+TXN000381,2025-06-17,Bills,Society maintenance,1660.28,UPI,Debit
+TXN000899,2025-06-18,Food,Grocery shopping,591.3,UPI,Debit
+TXN000476,2025-06-18,Healthcare,Eye checkup,826.45,UPI,Debit
+TXN000823,2025-06-18,Food,Restaurant dinner,809.78,Cash,Debit
+TXN000147,2025-06-18,Shopping,Skincare products,150.0,Cash,Debit
+TXN000203,2025-06-18,Transport,Cab to airport,258.31,UPI,Debit
+TXN000192,2025-06-18,Food,Restaurant dinner,521.28,UPI,Debit
+TXN000168,2025-06-18,Food,Grocery shopping,729.36,Credit Card,Debit
+TXN000825,2025-06-18,Shopping,Flipkart order,608.99,UPI,Debit
+TXN000903,2025-06-18,Transport,Cab to airport,152.87,Credit Card,Debit
+TXN000675,2025-06-19,Shopping,Books,150.0,UPI,Debit
+TXN000762,2025-06-19,Food,Street food,374.4,Credit Card,Debit
+TXN000723,2025-06-19,Food,Food delivery - Swiggy,80.36,Cash,Debit
+TXN000008,2025-06-19,Food,Coffee and snacks,503.49,Debit Card,Credit
+TXN000211,2025-06-19,Entertainment,Bowling,1142.53,Credit Card,Debit
+TXN000659,2025-06-20,Transport,Bike service,169.81,Debit Card,Debit
+TXN000213,2025-06-20,Entertainment,Concert tickets,1372.4,UPI,Debit
+TXN000329,2025-06-21,Transport,Local train pass,212.41,UPI,Debit
+TXN000060,2025-06-21,Shopping,Sale purchase,3451.09,Cash,Debit
+TXN000010,2025-06-21,Food,Food delivery - Swiggy,458.51,Debit Card,Debit
+TXN000973,2025-06-21,Transport,Auto rickshaw,234.06,Debit Card,Debit
+TXN000068,2025-06-21,Healthcare,Dental checkup,2705.3,UPI,Debit
+TXN000373,2025-06-21,Food,Restaurant dinner,640.23,UPI,Debit
+TXN000216,2025-06-21,Food,Food delivery - Zomato,501.79,UPI,Debit
+TXN000943,2025-06-21,Bills,Credit card bill,3150.2,UPI,Debit
+TXN000990,2025-06-22,Entertainment,Gaming - Steam purchase,816.13,Debit Card,Debit
+TXN000907,2025-06-22,Transport,Fuel - petrol,15.0,Credit Card,Debit
+TXN000339,2025-06-22,Shopping,Electronics,2325.86,UPI,Debit
+TXN000372,2025-06-22,Food,Meal prep supplies,449.6,Credit Card,Debit
+TXN000352,2025-06-22,Transport,Fuel - petrol,297.54,Debit Card,Debit
+TXN000043,2025-06-22,Food,Coffee and snacks,326.87,UPI,Debit
+TXN000657,2025-06-22,Healthcare,Diagnostic tests,1220.89,Net Banking,Debit
+TXN000132,2025-06-22,Transport,Fuel - petrol,156.86,Credit Card,Debit
+TXN000322,2025-06-23,Transport,Ola ride,209.52,Credit Card,Debit
+TXN000924,2025-06-23,Transport,Fuel - diesel,79.99,Credit Card,Debit
+TXN000756,2025-06-23,Entertainment,Gaming - Steam purchase,2379.43,Cash,Debit
+TXN000071,2025-06-23,Transport,Metro card recharge,186.14,Credit Card,Debit
+TXN000635,2025-06-23,Food,Weekend brunch,147.58,UPI,Debit
+TXN000455,2025-06-23,Bills,Water bill,1969.74,UPI,Debit
+TXN000669,2025-06-24,Food,Dinner with friends,35.0,UPI,Debit
+TXN000463,2025-06-24,Bills,Electricity bill,1800.27,UPI,Debit
+TXN000159,2025-06-24,Food,Grocery shopping,111.74,UPI,Debit
+TXN000958,2025-06-24,Transport,Fuel - diesel,195.68,UPI,Debit
+TXN000678,2025-06-24,Entertainment,Amusement park,1851.36,UPI,Debit
+TXN000666,2025-06-25,Transport,Fuel - diesel,160.64,Net Banking,Debit
+TXN000238,2025-06-25,Bills,Credit card bill,2686.45,UPI,Debit
+TXN000873,2025-06-25,Entertainment,Gaming - Steam purchase,80.0,UPI,Debit
+TXN000875,2025-06-25,Entertainment,Gaming - Steam purchase,780.12,Cash,Debit
+TXN000263,2025-06-25,Entertainment,Streaming rental,80.0,Net Banking,Debit
+TXN000886,2025-06-26,Transport,Fuel - diesel,334.67,Cash,Debit
+TXN000841,2025-06-26,Bills,Mobile recharge - Airtel,18613.2,Credit Card,Debit
+TXN000942,2025-06-26,Transport,Cab to airport,237.25,Credit Card,Debit
+TXN000991,2025-06-26,Food,Grocery shopping,391.68,UPI,Debit
+TXN000813,2025-06-26,Others,Household items,1657.58,Debit Card,Debit
+TXN000634,2025-06-26,Bills,Loan EMI,2073.12,UPI,Debit
+TXN000055,2025-06-26,Food,Grocery shopping,556.2,Credit Card,Debit
+TXN000129,2025-06-26,Shopping,Home decor,1699.3,Debit Card,Debit
+TXN000582,2025-06-26,Bills,Water bill,2084.71,UPI,Debit
+TXN000658,2025-06-27,Others,Pet care,480.7,Debit Card,Debit
+TXN000616,2025-06-27,Transport,Ola ride,162.92,Credit Card,Debit
+TXN000422,2025-06-27,Transport,Bike service,325.53,Credit Card,Debit
+TXN000976,2025-06-27,Shopping,Accessories,150.0,Debit Card,Debit
+TXN000206,2025-06-27,Entertainment,Concert tickets,237.3,UPI,Debit
+TXN000665,2025-06-27,Bills,Society maintenance,1787.15,UPI,Debit
+TXN000894,2025-06-28,Food,Restaurant dinner,583.86,UPI,Debit
+TXN000552,2025-06-28,Food,Restaurant dinner,318.86,Debit Card,Debit
+TXN000849,2025-06-28,Transport,Bus pass,86.23,UPI,Debit
+TXN000767,2025-06-28,Food,Restaurant dinner,343.0,Credit Card,Debit
+TXN000485,2025-06-28,Entertainment,Bowling,346.19,Debit Card,Debit
+TXN000732,2025-06-28,Transport,Rapido ride,52.16,UPI,Debit
+TXN000757,2025-06-29,Shopping,Home decor,2486.64,UPI,Debit
+TXN000283,2025-06-29,Food,Grocery shopping,667.2,Debit Card,Debit
+TXN000688,2025-06-29,Healthcare,Pharmacy - medicines,637.77,UPI,Debit
+TXN000482,2025-06-29,Transport,Bike service,54.45,UPI,Debit
+TXN000913,2025-06-30,Entertainment,Concert tickets,949.63,UPI,Debit
+TXN000749,2025-06-30,Transport,Auto rickshaw,88.85,Cash,Debit
+TXN000344,2025-06-30,Food,Food delivery - Swiggy,248.61,Debit Card,Debit
+TXN000454,2025-06-30,Transport,Fuel - petrol,200.4,UPI,Debit
+TXN000362,2025-06-30,Food,Lunch at office canteen,656.55,UPI,Debit
+TXN000253,2025-06-30,Transport,Cab to airport,362.22,UPI,Debit
+TXN000741,2025-06-30,Transport,Uber ride,15.0,UPI,Credit
+TXN000150,2025-06-30,Food,Weekend brunch,409.4,UPI,Debit
