@@ -161,7 +161,7 @@ st.markdown("""
     .section-header {
         font-size: 1.25rem;
         font-weight: 600;
-        color: var(--text-color, var(--text-primary));
+        color: inherit;
         margin: 1.5rem 0 1rem 0;
         padding-bottom: 0.5rem;
         border-bottom: 2px solid var(--primary);
@@ -171,7 +171,7 @@ st.markdown("""
     .subsection-header {
         font-size: 1rem;
         font-weight: 600;
-        color: var(--text-color, var(--text-primary));
+        color: inherit;
         margin: 1rem 0 0.5rem 0;
     }
     
@@ -261,7 +261,7 @@ st.markdown("""
     /* Expander */
     .streamlit-expanderHeader {
         font-weight: 500;
-        color: var(--text-color, var(--text-primary));
+        color: inherit;
     }
     
     /* Success/Error messages */
